@@ -154,6 +154,32 @@ a { color: var(--gold-light); }
 }
 .card-link:hover { text-decoration: underline; }
 
+/* More pages */
+.more-pages { padding: 88px 0; border-top: 1px solid var(--line); }
+.more-pages h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+.page-list {
+  list-style: none;
+  margin: 40px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.page-list li {
+  background: var(--charcoal-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.page-list a {
+  display: block;
+  padding: 22px 24px;
+  color: var(--gold-light);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+.page-list a:hover { text-decoration: underline; }
+
 /* Work with us */
 .work {
   padding: 88px 0;
